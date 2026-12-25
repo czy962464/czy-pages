@@ -40,6 +40,12 @@ const worlds = [
     desc: "十二位角色，草原相见",
     path: "/xiyang",
   },
+  {
+    icon: "🔥",
+    name: "输入生日穿越到电影哪吒中",
+    desc: "十二位角色，我命由我不由天",
+    path: "/nezha",
+  },
 ];
 </script>
 

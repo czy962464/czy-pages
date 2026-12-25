@@ -38,6 +38,11 @@ const routes: Array<RouteRecordRaw> = [
     component: () => import("@/views/xiyang.vue"), // 懒加载组件
   },
   {
+    path: "/nezha",
+    name: "Nezha",
+    component: () => import("@/views/nezha.vue"), // 懒加载组件
+  },
+  {
     path: "/birthday",
     name: "Birthday",
     component: () => import("@/views/birthdayList.vue"), // 懒加载组件
