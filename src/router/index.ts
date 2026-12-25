@@ -22,6 +22,26 @@ const routes: Array<RouteRecordRaw> = [
     name: "Daohang",
     component: () => import("@/views/daohang.vue"), // 懒加载组件
   },
+  {
+    path: "/emperor",
+    name: "Emperor",
+    component: () => import("@/views/emperor.vue"), // 懒加载组件
+  },
+  {
+    path: "/cultivator",
+    name: "Cultivator",
+    component: () => import("@/views/cultivator.vue"), // 懒加载组件
+  },
+  {
+    path: "/xiyang",
+    name: "Xiyang",
+    component: () => import("@/views/xiyang.vue"), // 懒加载组件
+  },
+  {
+    path: "/birthday",
+    name: "Birthday",
+    component: () => import("@/views/birthdayList.vue"), // 懒加载组件
+  },
 ];
 
 const router = createRouter({
